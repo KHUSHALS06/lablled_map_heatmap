@@ -1,0 +1,5 @@
+tiles/
+build/
+dist/
+__pycache__/
+*.pyc
